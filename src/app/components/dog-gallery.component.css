@@ -1,0 +1,132 @@
+:host {
+  display: block;
+  font-family: 'Poppins', sans-serif; 
+  background-color: #fff0f5; 
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.gallery-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff0f5; 
+  min-height: 100vh;
+}
+
+h1 {
+  color: #d81b60;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+.btn-cargar {
+  background-color: #ff80ab;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 40px; 
+  transition: 0.3s;
+}
+
+.btn-cargar:hover {
+  background-color: #d81b60;
+  transform: scale(1.05);
+}
+
+.dog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.dog-card {
+  width: 100%;
+  height: 200px; 
+  border-radius: 15px;
+  overflow: hidden;
+  border: 5px solid white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dog-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+h1 {
+  color: #d81b60; 
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+  border-bottom: 3px solid #ff80ab;
+  padding-bottom: 10px;
+}
+
+.btn-cargar {
+  background: linear-gradient(45deg, #ff80ab, #d81b60);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(216, 27, 96, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-cargar:hover {
+  background: linear-gradient(45deg, #d81b60, #ff80ab);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(216, 27, 96, 0.5);
+}
+
+.btn-cargar:active {
+  transform: translateY(1px);
+}
+
+.dog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+  gap: 20px;
+  width: 100%;
+}
+
+.dog-card {
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex; 
+}
+
+.dog-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dog-image {
+  width: 100%;
+  height: 250px; 
+  object-fit: cover; 
+  border: 4px solid #fce4ec;
+}

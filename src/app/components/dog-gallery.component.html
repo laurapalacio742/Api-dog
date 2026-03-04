@@ -1,0 +1,15 @@
+<div class="gallery-container">
+  <h1>Mis Perritos 🐾</h1>
+
+  <button class="btn-cargar" (click)="loadDogs()">
+    Ver más perritos
+  </button>
+
+  <div class="dog-grid">
+    @for (dogUrl of dogs; track dogUrl) {
+      <div class="dog-card">
+        <img [src]="dogUrl" class="dog-image" alt="Perrito">
+      </div>
+    }
+  </div>
+</div>
